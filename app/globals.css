@@ -13,11 +13,10 @@
   margin: 0;
 }
 
-html,
-body {
+html, body {
   max-width: 100vw;
   overflow-x: hidden;
-  background-color: #050508;
+  background-color: #060608;
   color: #ffffff;
 }
 
@@ -27,11 +26,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-.font-display {
-  font-family: var(--font-display);
+::selection {
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
 }
 
-::selection {
-  background: rgba(139, 92, 246, 0.3);
-  color: white;
+* {
+  cursor: none;
 }
